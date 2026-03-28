@@ -1,0 +1,9 @@
+streamlit
+pdfplumber
+pymupdf
+pypdf
+pdf2image
+pytesseract
+Pillow
+groq
+python-dotenv
